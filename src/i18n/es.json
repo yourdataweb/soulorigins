@@ -1,0 +1,213 @@
+{
+  "lang": "es",
+  "locale": "es_ES",
+  "ogLocale": "es_ES",
+  "pathPrefix": "../",
+  "countryName": "España",
+  "meta": {
+    "title": "Soul Origins Tattoo Studio · Tatuajes en Vilanova i la Geltrú",
+    "description": "Estudio de tatuaje en la calle del Pare Garí, 36, Vilanova i la Geltrú. Diseño a medida, tatuaje y micropigmentación de cejas, con cita previa.",
+    "ogAlt": "Soul Origins Tattoo Studio, estudio de tatuaje en Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Tatuaje · Vilanova i la Geltrú"
+  },
+  "nav": {
+    "s1": "El estudio",
+    "s2": "Qué hacemos",
+    "s3": "La sesión",
+    "s4": "Cuidado",
+    "s5": "Opiniones",
+    "contact": "Contacto",
+    "skip": "Ve al contenido principal",
+    "label": "Navegación principal"
+  },
+  "hero": {
+    "eyebrow": "Calle del Pare Garí, 36 · Vilanova i la Geltrú",
+    "title": "Un tatuaje que se piensa antes de hacerse",
+    "subtitle": "Estudio de tatuaje en Vilanova. Se habla del diseño, se dibuja, se prueba en la piel y solo después se coge la aguja.",
+    "ctaPrimary": "Pedir cita",
+    "ctaSecondary": "Cómo llegar",
+    "fact1": "Diseño a medida y tatuaje",
+    "fact2": "Micropigmentación de cejas",
+    "fact3": "Material de un solo uso",
+    "viewOnGoogle": "Ver la ficha en Google",
+    "photoAlt": "Interior del estudio de tatuaje, con el puesto de trabajo y el material",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "El estudio",
+    "title": "Un estudio donde el dibujo va antes que la aguja",
+    "lead": "Soul Origins es un estudio de tatuaje en la calle del Pare Garí, en Vilanova. Trabaja con cita y con diseños hechos para cada persona.",
+    "body1": "Un tatuaje no se quita con agua. Por eso la primera parte del trabajo no es tatuar: es entender qué quieres, dónde lo quieres y cómo envejecerá en ese lugar del cuerpo. Después viene el dibujo, y después la piel.",
+    "body2": "Los clientes hablan del trato y del cuidado del detalle: un ambiente tranquilo, explicaciones claras de lo que se va a hacer y un resultado que aguanta los años.",
+    "fact1Label": "Con cita",
+    "fact1Value": "Sesiones programadas",
+    "fact2Label": "Diseño",
+    "fact2Value": "Hecho a medida",
+    "fact3Label": "Material",
+    "fact3Value": "De un solo uso",
+    "fact4Label": "Idiomas",
+    "fact4Value": "Catalán, castellano e inglés"
+  },
+  "features": {
+    "eyebrow": "Qué hacemos",
+    "title": "Del dibujo pequeño a la pieza grande",
+    "lead": "Estos son los trabajos que se hacen más a menudo. Si el tuyo es otra cosa, explícalo: se valora igual.",
+    "items": {
+      "custom": {
+        "title": "Diseño a medida",
+        "text": "Se dibuja para ti, con la medida, el lugar y el estilo que has elegido."
+      },
+      "cover": {
+        "title": "Cubrir o arreglar",
+        "text": "Tatuajes antiguos que se integran en uno nuevo, o líneas que se repasan."
+      },
+      "small": {
+        "title": "Piezas pequeñas",
+        "text": "Letras, símbolos y detalles pequeños, con la precisión que pide el tamaño."
+      },
+      "brows": {
+        "title": "Micropigmentación",
+        "text": "Cejas más definidas, con un resultado natural y sin efecto dibujado."
+      },
+      "rework": {
+        "title": "Repaso y color",
+        "text": "Devolver la fuerza a un tatuaje apagado sin rehacerlo entero."
+      },
+      "aftercare": {
+        "title": "Cuidado posterior",
+        "text": "Lo que hay que hacer los primeros días, explicado antes de salir del estudio."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "La sesión",
+    "title": "Cómo se hace un tatuaje aquí",
+    "lead": "Cada paso existe para que el resultado sea el que quieres y no una sorpresa.",
+    "note": "Si es tu primer tatuaje, dilo: se explica todo con más calma y se puede empezar por una pieza pequeña.",
+    "items": {
+      "talk": {
+        "title": "Se habla",
+        "text": "Qué quieres, dónde, qué tamaño y qué estilo. Sin compromiso en la primera conversación."
+      },
+      "design": {
+        "title": "Se dibuja",
+        "text": "El diseño se prepara y se revisa contigo antes de la sesión."
+      },
+      "needle": {
+        "title": "Se tatúa",
+        "text": "Con material de un solo uso y el tiempo que necesite la pieza."
+      },
+      "heal": {
+        "title": "Se cura",
+        "text": "Se explican los primeros días y se resuelve cualquier duda por mensaje."
+      },
+      "result": {
+        "title": "Se revisa",
+        "text": "Una vez curado, se mira el resultado y, si hace falta, se retoca."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Higiene y material",
+    "title": "Lo que no se ve en el vídeo",
+    "text": "Agujas de un solo uso, material estéril y superficies cubiertas entre cliente y cliente. Es la parte del estudio que no sale en las fotos y la que hace que todo vaya bien.",
+    "note": "Si tienes una condición médica o tomas medicación, dilo al pedir hora: puede cambiar la forma de trabajar.",
+    "chip1": "Agujas de un solo uso",
+    "chip2": "Material estéril",
+    "chip3": "Zona cubierta",
+    "chip4": "Consentimiento informado"
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Lo que dicen los clientes",
+    "lead": "Opiniones publicadas en la ficha de Google del estudio, reproducidas tal como las escribieron.",
+    "starsLabel": "{n} de 5 estrellas",
+    "reviewsWord": "opiniones",
+    "onGoogle": "en Google",
+    "readAll": "Leer todas las opiniones",
+    "items": {
+      "detail": {
+        "text": "Un tipo excepcional. Edu me trató increíblemente bien desde el primer momento: muy amable, profesional y atento a cada detalle. Se nota la pasión y el cuidado que pone en su trabajo.",
+        "author": "Jonathan Ferrer",
+        "meta": "Hace 2 meses",
+        "stars": 5
+      },
+      "result": {
+        "text": "No podría estar más contenta con la experiencia en Soul Origins. El tatuaje quedó precioso y estoy muy agradecida a Edu por su trabajo. Desde el primer momento fue muy amable, educado y atento a todo.",
+        "author": "Thulyo Rosa",
+        "meta": "Hace una semana",
+        "stars": 5
+      },
+      "brows": {
+        "text": "Estoy encantada con el resultado y con todo el proceso. Fui al estudio por un tratamiento combinado de cejas, para mejorar un trabajo anterior y conseguir un resultado más natural. Cami condujo todo el proceso con mucho cuidado.",
+        "author": "Nelly To",
+        "meta": "Hace 3 meses",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Pedir cita o preguntar",
+    "lead": "Para encargar un diseño, el mensaje va bien: explica qué quieres y dónde. Si ya tienes claro el dibujo, llama y se busca hora.",
+    "addressLabel": "Dirección",
+    "phoneNote": "Llamada directa al estudio.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Ficha en Google",
+    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+    "mapLoad": "Cargar el mapa",
+    "mapTitle": "Mapa con la ubicación del estudio",
+    "ctaCall": "Llamar al estudio",
+    "ctaDirections": "Indicaciones",
+    "whatsappCta": "Escribir por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Estudio de tatuaje y micropigmentación en la calle del Pare Garí, Vilanova i la Geltrú.",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "legalTitle": "Información",
+    "siteLink": "Ficha en Google",
+    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Aceptar",
+    "reject": "Solo esenciales",
+    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+  },
+  "a11y": {
+    "langSwitch": "Cambio de idioma",
+    "menuToggle": "Abre el menú"
+  },
+  "offer": {
+    "kicker": "La hemos hecho para tu negocio",
+    "title": "Solo tienes que decidir si la quieres.",
+    "lead": "",
+    "priceWasLabel": "Hacerla desde cero",
+    "priceWas": "800 – 1.800 € + mantenimiento",
+    "priceNowLabel": "Con nosotros",
+    "priceNow": "120 €",
+    "priceNowNote": "al año + IVA",
+    "priceEquiv": "Son 10 € al mes, todo incluido.",
+    "features": [
+      "Tres idiomas: catalán, castellano e inglés",
+      "Preparada para Google y para los asistentes de IA",
+      "Tus opiniones reales de Google, ya incluidas",
+      "Hecha para el móvil, la tableta y el ordenador"
+    ],
+    "until": "En línea hasta el",
+    "days": "Quedan {n} días",
+    "cta": "Me la quedo",
+    "ctaPhone": "Llama y quédate con ella",
+    "ctaMail": "Escríbenos y quédate con ella",
+    "contact": "Habla con alguien del equipo",
+    "call": "Llámanos",
+    "close": "Cerrar",
+    "pill": "¿Qué pasa con esta web?",
+    "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
+    "termsLabel": "Condiciones",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
