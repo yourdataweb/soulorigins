@@ -129,7 +129,9 @@ jobs:
             exit 1
           fi
       # Every published site is registered in the "websites" table: one record per
-      # site carrying domain, subdomain, website_id, url and creationtime. The table
+      # site carrying domain, subdomain, name, website_id, url and creationtime. The
+      # display name is read from src/data.json so the landing page can show the
+      # business instead of the code name, and it cannot drift from the page. The table
       # is keyed on domain + subdomain. website_id mirrors url for now. A record that
       # already exists keeps its original creationtime (the URL fields are updated);
       # only a first insert stamps creationtime. No DescribeTable: the step needs
@@ -148,6 +150,16 @@ jobs:
           code = os.environ["SITE_CODE"]
           domain = os.environ["SITE_DOMAIN"]
           url = f"https://{code}.{domain}/"
+
+          # The display name for the landing page. Read from the site's own data
+          # rather than a workflow env line: business names contain commas, quotes
+          # and ampersands, which would have to be escaped per site in YAML.
+          try:
+              with open("src/data.json", encoding="utf-8") as fh:
+                  name = (json.load(fh).get("name") or "").strip()
+          except Exception:
+              name = ""
+          name = name or code
 
           def run(*args):
               return subprocess.run(["aws", *args, "--output", "json"],
@@ -172,6 +184,7 @@ jobs:
           item = {
               "domain": {"S": domain},
               "subdomain": {"S": code},
+              "name": {"S": name},
               "website_id": {"S": url},
               "url": {"S": url},
               "creationtime": stamp("S"),
@@ -187,12 +200,13 @@ jobs:
                                      "subdomain": item["subdomain"]})
                   again = run("dynamodb", "update-item", "--table-name", table,
                               "--key", key,
-                              "--update-expression", "SET #u = :u, #w = :w",
+                              "--update-expression", "SET #u = :u, #w = :w, #n = :n",
                               "--expression-attribute-names",
-                              '{"#u":"url","#w":"website_id"}',
+                              '{"#u":"url","#w":"website_id","#n":"name"}',
                               "--expression-attribute-values",
                               json.dumps({":u": item["url"],
-                                           ":w": item["website_id"]}))
+                                           ":w": item["website_id"],
+                                           ":n": item["name"]}))
                   return again, "updated (creationtime kept)"
               return done, "failed"
 
