@@ -1,215 +1,214 @@
 {
- "lang": "en",
- "locale": "en_GB",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "meta": {
-  "title": "Soul Origins Tattoo Studio · Tattoos in Vilanova i la Geltrú",
-  "description": "Tattoo studio on Carrer del Pare Garí, 36, Vilanova i la Geltrú. Custom design, tattooing and eyebrow micropigmentation, by appointment.",
-  "ogAlt": "Soul Origins Tattoo Studio, tattoo studio in Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Tattoo · Vilanova i la Geltrú"
- },
- "nav": {
-  "s1": "The studio",
-  "s2": "What we do",
-  "s3": "The session",
-  "s4": "Aftercare",
-  "s5": "Reviews",
-  "contact": "Contact",
-  "skip": "Skip to main content",
-  "label": "Main navigation"
- },
- "hero": {
-  "eyebrow": "Carrer del Pare Garí, 36 · Vilanova i la Geltrú",
-  "title": "A tattoo that is thought through first",
-  "subtitle": "A tattoo studio in Vilanova. We talk about the design, draw it, try it on the skin, and only then pick up the needle.",
-  "ctaPrimary": "Book an appointment",
-  "ctaSecondary": "Get directions",
-  "fact1": "Custom design and tattooing",
-  "fact2": "Eyebrow micropigmentation",
-  "fact3": "Single-use materials",
-  "viewOnGoogle": "See the Google listing",
-  "photoAlt": "Inside the tattoo studio, with the work station and equipment",
-  "photoCredit": "Photo"
- },
- "about": {
-  "eyebrow": "The studio",
-  "title": "A studio where the drawing comes before the needle",
-  "lead": "Soul Origins is a tattoo studio on Carrer del Pare Garí in Vilanova. It works by appointment and with designs made for each person.",
-  "body1": "A tattoo does not come off with water. That is why the first part of the job is not tattooing: it is understanding what you want, where, and how it will age on that part of the body. Then comes the drawing, and then the skin.",
-  "body2": "Clients talk about the manner and the attention to detail: a calm room, clear explanations of what will happen, and a result that holds up over the years.",
-  "fact1Label": "By appointment",
-  "fact1Value": "Booked sessions",
-  "fact2Label": "Design",
-  "fact2Value": "Made to measure",
-  "fact3Label": "Materials",
-  "fact3Value": "Single use",
-  "fact4Label": "Languages",
-  "fact4Value": "Catalan, Spanish and English"
- },
- "features": {
-  "eyebrow": "What we do",
-  "title": "From a small mark to a large piece",
-  "lead": "These are the jobs we are asked for most. If yours is something else, say so: it gets the same attention.",
-  "items": {
-   "custom": {
-    "title": "Custom design",
-    "text": "Drawn for you, at the size, place and style you have chosen."
-   },
-   "cover": {
-    "title": "Cover-ups and fixes",
-    "text": "Older tattoos worked into a new one, or lines that need going over."
-   },
-   "small": {
-    "title": "Small pieces",
-    "text": "Letters, symbols and small details, with the precision the size demands."
-   },
-   "brows": {
-    "title": "Micropigmentation",
-    "text": "Brows with more definition, natural-looking and without a drawn-on effect."
-   },
-   "rework": {
-    "title": "Touch-ups and colour",
-    "text": "Bringing a faded tattoo back without redoing the whole thing."
-   },
-   "aftercare": {
-    "title": "Aftercare",
-    "text": "What to do in the first days, explained before you leave the studio."
-   }
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "meta": {
+    "title": "Soul Origins Tattoo Studio · Tattoos in Vilanova i la Geltrú",
+    "description": "Tattoo studio on Carrer del Pare Garí, 36, Vilanova i la Geltrú. Custom design, tattooing and eyebrow micropigmentation, by appointment.",
+    "ogAlt": "Soul Origins Tattoo Studio, tattoo studio in Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Tattoo · Vilanova i la Geltrú"
+  },
+  "nav": {
+    "s1": "The studio",
+    "s2": "What we do",
+    "s3": "The session",
+    "s4": "Aftercare",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer del Pare Garí, 36 · Vilanova i la Geltrú",
+    "title": "A tattoo that is thought through first",
+    "subtitle": "A tattoo studio in Vilanova. We talk about the design, draw it, try it on the skin, and only then pick up the needle.",
+    "ctaPrimary": "Book an appointment",
+    "ctaSecondary": "Get directions",
+    "fact1": "Custom design and tattooing",
+    "fact2": "Eyebrow micropigmentation",
+    "fact3": "Single-use materials",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Inside the tattoo studio, with the work station and equipment",
+    "photoCredit": "Photo"
+  },
+  "about": {
+    "eyebrow": "The studio",
+    "title": "A studio where the drawing comes before the needle",
+    "lead": "Soul Origins is a tattoo studio on Carrer del Pare Garí in Vilanova. It works by appointment and with designs made for each person.",
+    "body1": "A tattoo does not come off with water. That is why the first part of the job is not tattooing: it is understanding what you want, where, and how it will age on that part of the body. Then comes the drawing, and then the skin.",
+    "body2": "Clients talk about the manner and the attention to detail: a calm room, clear explanations of what will happen, and a result that holds up over the years.",
+    "fact1Label": "By appointment",
+    "fact1Value": "Booked sessions",
+    "fact2Label": "Design",
+    "fact2Value": "Made to measure",
+    "fact3Label": "Materials",
+    "fact3Value": "Single use",
+    "fact4Label": "Languages",
+    "fact4Value": "Catalan, Spanish and English"
+  },
+  "features": {
+    "eyebrow": "What we do",
+    "title": "From a small mark to a large piece",
+    "lead": "These are the jobs we are asked for most. If yours is something else, say so: it gets the same attention.",
+    "items": {
+      "custom": {
+        "title": "Custom design",
+        "text": "Drawn for you, at the size, place and style you have chosen."
+      },
+      "cover": {
+        "title": "Cover-ups and fixes",
+        "text": "Older tattoos worked into a new one, or lines that need going over."
+      },
+      "small": {
+        "title": "Small pieces",
+        "text": "Letters, symbols and small details, with the precision the size demands."
+      },
+      "brows": {
+        "title": "Micropigmentation",
+        "text": "Brows with more definition, natural-looking and without a drawn-on effect."
+      },
+      "rework": {
+        "title": "Touch-ups and colour",
+        "text": "Bringing a faded tattoo back without redoing the whole thing."
+      },
+      "aftercare": {
+        "title": "Aftercare",
+        "text": "What to do in the first days, explained before you leave the studio."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "The session",
+    "title": "How a tattoo happens here",
+    "lead": "Every step exists so the result is what you wanted and not a surprise.",
+    "note": "If it is your first tattoo, say so: everything is explained more slowly, and a small piece is a fine place to start.",
+    "items": {
+      "talk": {
+        "title": "We talk",
+        "text": "What you want, where, at what size and in what style. No commitment in the first conversation."
+      },
+      "design": {
+        "title": "We draw",
+        "text": "The design is prepared and reviewed with you before the session."
+      },
+      "needle": {
+        "title": "We tattoo",
+        "text": "With single-use equipment and as long as the piece needs."
+      },
+      "heal": {
+        "title": "It heals",
+        "text": "The first days are explained, and questions are answered by message."
+      },
+      "result": {
+        "title": "We check it",
+        "text": "Once healed, the result is looked at and touched up if needed."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Hygiene and equipment",
+    "title": "The part that is not in the video",
+    "text": "Single-use needles, sterile equipment and surfaces covered between one client and the next. It is the part of the studio that never appears in photos and the one that makes everything go well.",
+    "note": "If you have a medical condition or take medication, say so when booking: it can change how we work.",
+    "chip1": "Single-use needles",
+    "chip2": "Sterile equipment",
+    "chip3": "Covered work area",
+    "chip4": "Informed consent"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the studio's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "detail": {
+        "text": "An exceptional guy. Edu treated me incredibly well from the first moment: very friendly, professional and attentive to every detail. You can really see the passion and care he puts into his work.",
+        "author": "Jonathan Ferrer",
+        "meta": "2 months ago",
+        "stars": 5
+      },
+      "result": {
+        "text": "I could not be happier with my experience at Soul Origins. The tattoo turned out beautifully and I am so grateful to Edu for his work. From the first moment he was kind, polite and attentive to everything.",
+        "author": "Thulyo Rosa",
+        "meta": "a week ago",
+        "stars": 5
+      },
+      "brows": {
+        "text": "I am delighted with the result and the whole process. I went in for a combined eyebrow treatment, to improve earlier work and get a much more natural result. Cami guided the process with real care.",
+        "author": "Nelly To",
+        "meta": "3 months ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Book or ask a question",
+    "lead": "To commission a design, a message works: say what you want and where. If the drawing is already clear, call and a time is found.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the studio.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the studio location",
+    "ctaCall": "Call the studio",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Tattoo studio and micropigmentation on Carrer del Pare Garí, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "menu": {
-  "eyebrow": "The session",
-  "title": "How a tattoo happens here",
-  "lead": "Every step exists so the result is what you wanted and not a surprise.",
-  "note": "If it is your first tattoo, say so: everything is explained more slowly, and a small piece is a fine place to start.",
-  "items": {
-   "talk": {
-    "title": "We talk",
-    "text": "What you want, where, at what size and in what style. No commitment in the first conversation."
-   },
-   "design": {
-    "title": "We draw",
-    "text": "The design is prepared and reviewed with you before the session."
-   },
-   "needle": {
-    "title": "We tattoo",
-    "text": "With single-use equipment and as long as the piece needs."
-   },
-   "heal": {
-    "title": "It heals",
-    "text": "The first days are explained, and questions are answered by message."
-   },
-   "result": {
-    "title": "We check it",
-    "text": "Once healed, the result is looked at and touched up if needed."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Hygiene and equipment",
-  "title": "The part that is not in the video",
-  "text": "Single-use needles, sterile equipment and surfaces covered between one client and the next. It is the part of the studio that never appears in photos and the one that makes everything go well.",
-  "note": "If you have a medical condition or take medication, say so when booking: it can change how we work.",
-  "chip1": "Single-use needles",
-  "chip2": "Sterile equipment",
-  "chip3": "Covered work area",
-  "chip4": "Informed consent"
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "What customers say",
-  "lead": "Reviews published on the studio's Google listing, reproduced as they were written.",
-  "starsLabel": "{n} out of 5 stars",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all reviews",
-  "items": {
-   "detail": {
-    "text": "An exceptional guy. Edu treated me incredibly well from the first moment: very friendly, professional and attentive to every detail. You can really see the passion and care he puts into his work.",
-    "author": "Jonathan Ferrer",
-    "meta": "2 months ago",
-    "stars": 5
-   },
-   "result": {
-    "text": "I could not be happier with my experience at Soul Origins. The tattoo turned out beautifully and I am so grateful to Edu for his work. From the first moment he was kind, polite and attentive to everything.",
-    "author": "Thulyo Rosa",
-    "meta": "a week ago",
-    "stars": 5
-   },
-   "brows": {
-    "text": "I am delighted with the result and the whole process. I went in for a combined eyebrow treatment, to improve earlier work and get a much more natural result. Cami guided the process with real care.",
-    "author": "Nelly To",
-    "meta": "3 months ago",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contact",
-  "title": "Book or ask a question",
-  "lead": "To commission a design, a message works: say what you want and where. If the drawing is already clear, call and a time is found.",
-  "addressLabel": "Address",
-  "phoneNote": "Direct line to the studio.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Google listing",
-  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the studio location",
-  "ctaCall": "Call the studio",
-  "ctaDirections": "Directions",
-  "whatsappCta": "Message on WhatsApp"
- },
- "footer": {
-  "tagline": "Tattoo studio and micropigmentation on Carrer del Pare Garí, Vilanova i la Geltrú.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "siteLink": "Google listing",
-  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Accept",
-  "reject": "Essentials only",
-  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
- },
- "a11y": {
-  "langSwitch": "Language switch",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Building it from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That is €10 a month, all included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll take it",
-  "ctaPhone": "Call and keep it",
-  "ctaMail": "Write and keep it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What is this website?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }
