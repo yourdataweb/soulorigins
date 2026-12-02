@@ -1,213 +1,214 @@
 {
-  "lang": "ca",
-  "locale": "ca_ES",
-  "ogLocale": "ca_ES",
-  "pathPrefix": "./",
-  "countryName": "Espanya",
-  "meta": {
-    "title": "Soul Origins Tattoo Studio · Tatuatges a Vilanova i la Geltrú",
-    "description": "Estudi de tatuatge al Carrer del Pare Garí, 36, Vilanova i la Geltrú. Disseny a mida, tatuatge i micropigmentació de celles, amb cita prèvia.",
-    "ogAlt": "Soul Origins Tattoo Studio, estudi de tatuatge a Vilanova i la Geltrú"
-  },
-  "brand": {
-    "sub": "Tatuatge · Vilanova i la Geltrú"
-  },
-  "nav": {
-    "s1": "L'estudi",
-    "s2": "Què fem",
-    "s3": "La sessió",
-    "s4": "Cura",
-    "s5": "Opinions",
-    "contact": "Contacte",
-    "skip": "Ves al contingut principal",
-    "label": "Navegació principal"
-  },
-  "hero": {
-    "eyebrow": "Carrer del Pare Garí, 36 · Vilanova i la Geltrú",
-    "title": "Un tatuatge que es pensa abans de fer-se",
-    "subtitle": "Estudi de tatuatge a Vilanova. Es parla del disseny, es dibuixa, es prova a la pell i només després s'agafa l'agulla.",
-    "ctaPrimary": "Demanar cita",
-    "ctaSecondary": "Com arribar-hi",
-    "fact1": "Disseny a mida i tatuatge",
-    "fact2": "Micropigmentació de celles",
-    "fact3": "Material d'un sol ús",
-    "viewOnGoogle": "Veure la fitxa a Google",
-    "photoAlt": "Interior de l'estudi de tatuatge, amb el lloc de treball i el material",
-    "photoCredit": "Foto"
-  },
-  "about": {
-    "eyebrow": "L'estudi",
-    "title": "Un estudi on el dibuix ve abans que l'agulla",
-    "lead": "Soul Origins és un estudi de tatuatge al Carrer del Pare Garí, a Vilanova. Treballa amb cita i amb dissenys fets per a cada persona.",
-    "body1": "Un tatuatge no es treu amb aigua. Per això la primera part de la feina no és tatuar: és entendre què vols, on el vols i com envellirà en aquell lloc del cos. Després ve el dibuix, i després la pell.",
-    "body2": "Els clients en parlen del tracte i de la cura del detall: un ambient tranquil, explicacions clares del que es farà i un resultat que aguanta els anys.",
-    "fact1Label": "Amb cita",
-    "fact1Value": "Sessions programades",
-    "fact2Label": "Disseny",
-    "fact2Value": "Fet a mida",
-    "fact3Label": "Material",
-    "fact3Value": "D'un sol ús",
-    "fact4Label": "Idiomes",
-    "fact4Value": "Català, castellà i anglès"
-  },
-  "features": {
-    "eyebrow": "Què fem",
-    "title": "Del dibuix petit a la peça gran",
-    "lead": "Aquests són els treballs que es fan més sovint. Si el teu és una altra cosa, explica-ho: es valora igual.",
-    "items": {
-      "custom": {
-        "title": "Disseny a mida",
-        "text": "Es dibuixa per a tu, amb la mida, el lloc i l'estil que has triat."
-      },
-      "cover": {
-        "title": "Cobrir o arreglar",
-        "text": "Tatuatges antics que s'integren en un de nou, o línies que es repassen."
-      },
-      "small": {
-        "title": "Peques peces",
-        "text": "Lletres, símbols i detalls petits, amb la precisió que demana la mida."
-      },
-      "brows": {
-        "title": "Micropigmentació",
-        "text": "Celles més definides, amb un resultat natural i sense efecte dibuixat."
-      },
-      "rework": {
-        "title": "Repàs i color",
-        "text": "Tornar la força a un tatuatge apagat sense refer-lo sencer."
-      },
-      "aftercare": {
-        "title": "Cura posterior",
-        "text": "El que cal fer els primers dies, explicat abans de marxar de l'estudi."
-      }
-    }
-  },
-  "menu": {
-    "eyebrow": "La sessió",
-    "title": "Com es fa un tatuatge aquí",
-    "lead": "Cada pas existeix perquè el resultat sigui el que vols i no una sorpresa.",
-    "note": "Si és el teu primer tatuatge, digues-ho: s'explica tot amb més calma i es pot començar per una peça petita.",
-    "items": {
-      "talk": {
-        "title": "Es parla",
-        "text": "Què vols, on, quina mida i quin estil. Sense compromís a la primera conversa."
-      },
-      "design": {
-        "title": "Es dibuixa",
-        "text": "El disseny es prepara i es revisa amb tu abans de la sessió."
-      },
-      "needle": {
-        "title": "Es tatua",
-        "text": "Amb material d'un sol ús i el temps que necessiti la peça."
-      },
-      "heal": {
-        "title": "Es cura",
-        "text": "S'expliquen els primers dies i es resol qualsevol dubte per missatge."
-      },
-      "result": {
-        "title": "Es revisa",
-        "text": "Un cop curat, es mira el resultat i, si cal, es retoca."
-      }
-    }
-  },
-  "aside": {
-    "eyebrow": "Higiene i material",
-    "title": "El que no es veu al vídeo",
-    "text": "Agulles d'un sol ús, material estèril i superfícies cobertes entre client i client. És la part de l'estudi que no surt a les fotos i la que fa que tot vagi bé.",
-    "note": "Si tens una condició mèdica o prens medicació, digues-ho en demanar hora: pot canviar la manera de treballar.",
-    "chip1": "Agulles d'un sol ús",
-    "chip2": "Material estèril",
-    "chip3": "Zona coberta",
-    "chip4": "Consentiment informat"
-  },
-  "reviews": {
-    "eyebrow": "Opinions",
-    "title": "El que diuen els clients",
-    "lead": "Opinions publicades a la fitxa de Google de l'estudi, reproduïdes tal com les van escriure.",
-    "starsLabel": "{n} de 5 estrelles",
-    "reviewsWord": "opinions",
-    "onGoogle": "a Google",
-    "readAll": "Llegir totes les opinions",
-    "items": {
-      "detail": {
-        "text": "Un tio excepcional. L'Edu em va tractar increïblement bé des del primer moment: molt amable, professional i atent a cada detall. Es nota la passió i la cura que posa a la feina.",
-        "author": "Jonathan Ferrer",
-        "meta": "Fa 2 mesos",
-        "stars": 5
-      },
-      "result": {
-        "text": "No podria estar més contenta amb l'experiència a Soul Origins. El tatuatge va quedar preciós i estic molt agraïda a l'Edu per la feina. Des del primer moment va ser molt amable, educat i atent a tot.",
-        "author": "Thulyo Rosa",
-        "meta": "Fa una setmana",
-        "stars": 5
-      },
-      "brows": {
-        "text": "Estic encantada amb el resultat i amb tot el procés. Vaig anar a l'estudi per un tractament combinat de celles, per millorar una feina anterior i aconseguir un resultat més natural. La Cami va conduir tot el procés amb molta cura.",
-        "author": "Nelly To",
-        "meta": "Fa 3 mesos",
-        "stars": 5
-      }
-    }
-  },
-  "contact": {
-    "eyebrow": "Contacte",
-    "title": "Demanar cita o preguntar",
-    "lead": "Per encarregar un disseny, el missatge va bé: explica què vols i on. Si ja tens clar el dibuix, truca i es busca hora.",
-    "addressLabel": "Adreça",
-    "phoneNote": "Trucada directa a l'estudi.",
-    "plusCodeLabel": "Plus code",
-    "listingLabel": "Fitxa a Google",
-    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
-    "mapLoad": "Carregar el mapa",
-    "mapTitle": "Mapa amb la ubicació de l'estudi",
-    "ctaCall": "Trucar a l'estudi",
-    "ctaDirections": "Indicacions",
-    "whatsappCta": "Escriure per WhatsApp"
-  },
-  "footer": {
-    "tagline": "Estudi de tatuatge i micropigmentació al Carrer del Pare Garí, Vilanova i la Geltrú.",
-    "navTitle": "Seccions",
-    "contactTitle": "Contacte",
-    "legalTitle": "Informació",
-    "siteLink": "Fitxa a Google",
-    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
-  },
-  "cookies": {
-    "policy": "Galetes",
-    "accept": "Acceptar",
-    "reject": "Només essencials",
-    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
-  },
-  "a11y": {
-    "langSwitch": "Canvi d'idioma",
-    "menuToggle": "Obre el menú"
-  },
-  "offer": {
-    "kicker": "L'hem feta per al teu negoci",
-    "title": "Només has de decidir si la vols.",
-    "lead": "",
-    "priceWasLabel": "Fer-la des de zero",
-    "priceWas": "800 – 1.800 € + manteniment",
-    "priceNowLabel": "Amb nosaltres",
-    "priceNow": "120 €",
-    "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
-    "features": [
-      "Tres idiomes: català, castellà i anglès",
-      "Preparada per a Google i per als assistents d'IA",
-      "Les teves opinions reals de Google, ja incloses",
-      "Feta per al mòbil, la tauleta i l'ordinador"
-    ],
-    "until": "En línia fins al",
-    "days": "Queden {n} dies",
-    "cta": "Me la quedo",
-    "ctaPhone": "Truca i queda-te-la",
-    "ctaMail": "Escriu-nos i queda-te-la",
-    "contact": "Parla amb algú de l'equip",
-    "call": "Truca'ns",
-    "close": "Tanca",
-    "pill": "Què passa amb aquesta web?",
-    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
-    "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+ "lang": "ca",
+ "locale": "ca_ES",
+ "ogLocale": "ca_ES",
+ "pathPrefix": "./",
+ "countryName": "Espanya",
+ "meta": {
+  "title": "Soul Origins Tattoo Studio · Tatuatges a Vilanova i la Geltrú",
+  "description": "Estudi de tatuatge al Carrer del Pare Garí, 36, Vilanova i la Geltrú. Disseny a mida, tatuatge i micropigmentació de celles, amb cita prèvia.",
+  "ogAlt": "Soul Origins Tattoo Studio, estudi de tatuatge a Vilanova i la Geltrú"
+ },
+ "brand": {
+  "sub": "Tatuatge · Vilanova i la Geltrú"
+ },
+ "nav": {
+  "s1": "L'estudi",
+  "s2": "Què fem",
+  "s3": "La sessió",
+  "s4": "Cura",
+  "s5": "Opinions",
+  "contact": "Contacte",
+  "skip": "Ves al contingut principal",
+  "label": "Navegació principal"
+ },
+ "hero": {
+  "eyebrow": "Carrer del Pare Garí, 36 · Vilanova i la Geltrú",
+  "title": "Un tatuatge que es pensa abans de fer-se",
+  "subtitle": "Estudi de tatuatge a Vilanova. Es parla del disseny, es dibuixa, es prova a la pell i només després s'agafa l'agulla.",
+  "ctaPrimary": "Demanar cita",
+  "ctaSecondary": "Com arribar-hi",
+  "fact1": "Disseny a mida i tatuatge",
+  "fact2": "Micropigmentació de celles",
+  "fact3": "Material d'un sol ús",
+  "viewOnGoogle": "Veure la fitxa a Google",
+  "photoAlt": "Interior de l'estudi de tatuatge, amb el lloc de treball i el material",
+  "photoCredit": "Foto"
+ },
+ "about": {
+  "eyebrow": "L'estudi",
+  "title": "Un estudi on el dibuix ve abans que l'agulla",
+  "lead": "Soul Origins és un estudi de tatuatge al Carrer del Pare Garí, a Vilanova. Treballa amb cita i amb dissenys fets per a cada persona.",
+  "body1": "Un tatuatge no es treu amb aigua. Per això la primera part de la feina no és tatuar: és entendre què vols, on el vols i com envellirà en aquell lloc del cos. Després ve el dibuix, i després la pell.",
+  "body2": "Els clients en parlen del tracte i de la cura del detall: un ambient tranquil, explicacions clares del que es farà i un resultat que aguanta els anys.",
+  "fact1Label": "Amb cita",
+  "fact1Value": "Sessions programades",
+  "fact2Label": "Disseny",
+  "fact2Value": "Fet a mida",
+  "fact3Label": "Material",
+  "fact3Value": "D'un sol ús",
+  "fact4Label": "Idiomes",
+  "fact4Value": "Català, castellà i anglès"
+ },
+ "features": {
+  "eyebrow": "Què fem",
+  "title": "Del dibuix petit a la peça gran",
+  "lead": "Aquests són els treballs que es fan més sovint. Si el teu és una altra cosa, explica-ho: es valora igual.",
+  "items": {
+   "custom": {
+    "title": "Disseny a mida",
+    "text": "Es dibuixa per a tu, amb la mida, el lloc i l'estil que has triat."
+   },
+   "cover": {
+    "title": "Cobrir o arreglar",
+    "text": "Tatuatges antics que s'integren en un de nou, o línies que es repassen."
+   },
+   "small": {
+    "title": "Peques peces",
+    "text": "Lletres, símbols i detalls petits, amb la precisió que demana la mida."
+   },
+   "brows": {
+    "title": "Micropigmentació",
+    "text": "Celles més definides, amb un resultat natural i sense efecte dibuixat."
+   },
+   "rework": {
+    "title": "Repàs i color",
+    "text": "Tornar la força a un tatuatge apagat sense refer-lo sencer."
+   },
+   "aftercare": {
+    "title": "Cura posterior",
+    "text": "El que cal fer els primers dies, explicat abans de marxar de l'estudi."
+   }
   }
+ },
+ "menu": {
+  "eyebrow": "La sessió",
+  "title": "Com es fa un tatuatge aquí",
+  "lead": "Cada pas existeix perquè el resultat sigui el que vols i no una sorpresa.",
+  "note": "Si és el teu primer tatuatge, digues-ho: s'explica tot amb més calma i es pot començar per una peça petita.",
+  "items": {
+   "talk": {
+    "title": "Es parla",
+    "text": "Què vols, on, quina mida i quin estil. Sense compromís a la primera conversa."
+   },
+   "design": {
+    "title": "Es dibuixa",
+    "text": "El disseny es prepara i es revisa amb tu abans de la sessió."
+   },
+   "needle": {
+    "title": "Es tatua",
+    "text": "Amb material d'un sol ús i el temps que necessiti la peça."
+   },
+   "heal": {
+    "title": "Es cura",
+    "text": "S'expliquen els primers dies i es resol qualsevol dubte per missatge."
+   },
+   "result": {
+    "title": "Es revisa",
+    "text": "Un cop curat, es mira el resultat i, si cal, es retoca."
+   }
+  }
+ },
+ "aside": {
+  "eyebrow": "Higiene i material",
+  "title": "El que no es veu al vídeo",
+  "text": "Agulles d'un sol ús, material estèril i superfícies cobertes entre client i client. És la part de l'estudi que no surt a les fotos i la que fa que tot vagi bé.",
+  "note": "Si tens una condició mèdica o prens medicació, digues-ho en demanar hora: pot canviar la manera de treballar.",
+  "chip1": "Agulles d'un sol ús",
+  "chip2": "Material estèril",
+  "chip3": "Zona coberta",
+  "chip4": "Consentiment informat"
+ },
+ "reviews": {
+  "eyebrow": "Opinions",
+  "title": "El que diuen els clients",
+  "lead": "Opinions publicades a la fitxa de Google de l'estudi, reproduïdes tal com les van escriure.",
+  "starsLabel": "{n} de 5 estrelles",
+  "reviewsWord": "opinions",
+  "onGoogle": "a Google",
+  "readAll": "Llegir totes les opinions",
+  "items": {
+   "detail": {
+    "text": "Un tio excepcional. L'Edu em va tractar increïblement bé des del primer moment: molt amable, professional i atent a cada detall. Es nota la passió i la cura que posa a la feina.",
+    "author": "Jonathan Ferrer",
+    "meta": "Fa 2 mesos",
+    "stars": 5
+   },
+   "result": {
+    "text": "No podria estar més contenta amb l'experiència a Soul Origins. El tatuatge va quedar preciós i estic molt agraïda a l'Edu per la feina. Des del primer moment va ser molt amable, educat i atent a tot.",
+    "author": "Thulyo Rosa",
+    "meta": "Fa una setmana",
+    "stars": 5
+   },
+   "brows": {
+    "text": "Estic encantada amb el resultat i amb tot el procés. Vaig anar a l'estudi per un tractament combinat de celles, per millorar una feina anterior i aconseguir un resultat més natural. La Cami va conduir tot el procés amb molta cura.",
+    "author": "Nelly To",
+    "meta": "Fa 3 mesos",
+    "stars": 5
+   }
+  }
+ },
+ "contact": {
+  "eyebrow": "Contacte",
+  "title": "Demanar cita o preguntar",
+  "lead": "Per encarregar un disseny, el missatge va bé: explica què vols i on. Si ja tens clar el dibuix, truca i es busca hora.",
+  "addressLabel": "Adreça",
+  "phoneNote": "Trucada directa a l'estudi.",
+  "plusCodeLabel": "Plus code",
+  "listingLabel": "Fitxa a Google",
+  "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+  "mapLoad": "Carregar el mapa",
+  "mapTitle": "Mapa amb la ubicació de l'estudi",
+  "ctaCall": "Trucar a l'estudi",
+  "ctaDirections": "Indicacions",
+  "whatsappCta": "Escriure per WhatsApp"
+ },
+ "footer": {
+  "tagline": "Estudi de tatuatge i micropigmentació al Carrer del Pare Garí, Vilanova i la Geltrú.",
+  "navTitle": "Seccions",
+  "contactTitle": "Contacte",
+  "legalTitle": "Informació",
+  "siteLink": "Fitxa a Google",
+  "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+ },
+ "cookies": {
+  "policy": "Galetes",
+  "accept": "Acceptar",
+  "reject": "Només essencials",
+  "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+ },
+ "a11y": {
+  "langSwitch": "Canvi d'idioma",
+  "menuToggle": "Obre el menú"
+ },
+ "offer": {
+  "kicker": "L'hem fet a mida per al teu negoci",
+  "title": "Només has de decidir si la vols.",
+  "lead": "",
+  "priceWasLabel": "Fer-la des de zero",
+  "priceWas": "800 – 1.800 € + manteniment",
+  "priceNowLabel": "Amb nosaltres",
+  "priceNow": "120 €",
+  "priceNowNote": "l'any + IVA",
+  "priceEquiv": "Són 10 € al mes, tot inclòs.",
+  "features": [
+   "La teva adreça, el telèfon i el teu horari, tal com són",
+   "Les teves opinions de Google, sense inventar-ne cap",
+   "En català, castellà i anglès",
+   "Subdomini i hosting inclòs",
+   "Dissenyat per a mòbil, tauleta i ordinador"
+  ],
+  "until": "En línia fins al",
+  "days": "Queden {n} dies",
+  "cta": "Me la quedo",
+  "ctaPhone": "Truca i queda-te-la",
+  "ctaMail": "Escriu-nos i queda-te-la",
+  "contact": "Parla amb algú de l'equip",
+  "call": "Truca'ns",
+  "close": "Tanca",
+  "pill": "Què passa amb aquesta web?",
+  "foot": "{terms}",
+  "termsLabel": "Condicions",
+  "termsHref": "https://websites.datarellie.com/conditions.html"
+ }
 }
