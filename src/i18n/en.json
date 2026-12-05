@@ -172,6 +172,7 @@
     "siteLink": "Google listing",
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
+  "brand_sub": "Tattoo · Vilanova i la Geltrú",
   "cookies": {
     "policy": "Cookies",
     "accept": "Accept",
@@ -191,7 +192,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -209,6 +210,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

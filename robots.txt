@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://soulorigins.vilanovailageltru.info/sitemap.xml
+Sitemap: https://soul-origins-tattoo-studio.vilanovailageltru.info/sitemap.xml

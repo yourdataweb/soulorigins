@@ -49,11 +49,11 @@ Cada pas existeix perquè el resultat sigui el que vols i no una sorpresa.
 
 ## Languages
 
-- [Català](https://soulorigins.vilanovailageltru.info/) — default
-- [Español](https://soulorigins.vilanovailageltru.info/es/)
-- [English](https://soulorigins.vilanovailageltru.info/en/)
+- [Català](https://soul-origins-tattoo-studio.vilanovailageltru.info/) — default
+- [Español](https://soul-origins-tattoo-studio.vilanovailageltru.info/es/)
+- [English](https://soul-origins-tattoo-studio.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://soulorigins.vilanovailageltru.info
-- Sitemap: https://soulorigins.vilanovailageltru.info/sitemap.xml
+- Home: https://soul-origins-tattoo-studio.vilanovailageltru.info
+- Sitemap: https://soul-origins-tattoo-studio.vilanovailageltru.info/sitemap.xml
